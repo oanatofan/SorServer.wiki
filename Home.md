@@ -1,3 +1,6 @@
 # Welcome to the SorServer wiki!
 
-To go to the blog go here 
+http://silvernightbird.tumblr.com/SOR/tchr.html pentru Raport.
+
+http://sorclient.eu-gb.mybluemix.net/ pentru client
+
